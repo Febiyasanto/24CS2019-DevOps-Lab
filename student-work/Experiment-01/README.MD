@@ -60,3 +60,19 @@ To understand and perform basic Git operations such as configuring Git, cloning 
 
 Successfully performed basic Git operations using Git Bash and GitHub.
 
+
+
+&#x20;**Feature Update**
+
+
+
+This content was added using a separate Git branch.
+
+
+
+Branch Name: feature-update
+
+
+
+Purpose: To demonstrate Git branching.
+
